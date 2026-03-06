@@ -153,5 +153,3 @@ This project follows a structured commit strategy:
 - **Program:** Console-based Calculator
 
 ---
-
-> Last updated: March 2026
